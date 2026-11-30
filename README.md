@@ -2,7 +2,8 @@
 
 > **Omnichannel location intelligence and Google Maps routing optimization matrix.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://geobridge-omnichanne-a1o7.bolt.host/)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **GeoBridge** optimizes last-mile dispatch, territory allocation, and omnichannel store-to-customer routing by combining geospatial distance matrices with real-time operational constraints.
